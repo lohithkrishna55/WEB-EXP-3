@@ -1,5 +1,5 @@
 # EX.No: 03 DEVELOP A DJANGO-BASED CRUD APPLICATION
-## Date:
+## Date:08/12/2026
 ## AIM
 
 To develop a Django-based web application that performs CRUD (Create, Read, Update, and Delete) operations on student records.
@@ -22,6 +22,7 @@ To develop a Django-based web application that performs CRUD (Create, Read, Upda
 
 
 ## OUTPUT
+<img width="1920" height="1080" alt="web exp 3 output" src="https://github.com/user-attachments/assets/125f6068-0ae9-4680-baaf-219ec60a4731" />
 
 
 
